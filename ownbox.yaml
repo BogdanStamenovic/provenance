@@ -22,3 +22,6 @@ install:
       - sudo bash deploy/uninstall.sh
 command:
   linux: /opt/provenance/current/.venv/bin/provenance
+
+dependencies:
+  - python
